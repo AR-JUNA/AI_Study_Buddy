@@ -1,0 +1,1 @@
+ALTER TABLE `studyTasks` ADD `reminderTriggeredAt` timestamp;

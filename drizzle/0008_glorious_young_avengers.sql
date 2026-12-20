@@ -1,0 +1,2 @@
+ALTER TABLE `quizQuestions` ADD `questionType` enum('multiple_choice','true_false','written') DEFAULT 'multiple_choice' NOT NULL;--> statement-breakpoint
+ALTER TABLE `quizQuestions` ADD `acceptedKeywords` text;

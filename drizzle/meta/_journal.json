@@ -1,0 +1,111 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1786479712703,
+      "tag": "0000_lethal_human_cannonball",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1786480067274,
+      "tag": "0001_remarkable_hardball",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1786480655918,
+      "tag": "0002_outgoing_magneto",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1786483675964,
+      "tag": "0003_amazing_absorbing_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1786483915248,
+      "tag": "0004_nervous_hemingway",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1786486067905,
+      "tag": "0005_premium_cerebro",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1786563504822,
+      "tag": "0006_youthful_machine_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1786566884667,
+      "tag": "0007_modern_gamma_corps",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1786692946616,
+      "tag": "0008_glorious_young_avengers",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "5",
+      "when": 1786701039501,
+      "tag": "0009_aberrant_puff_adder",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "5",
+      "when": 1786709339992,
+      "tag": "0010_modern_penance",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "5",
+      "when": 1786713579324,
+      "tag": "0011_simple_wallow",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "5",
+      "when": 1786713962368,
+      "tag": "0012_goofy_miss_america",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "5",
+      "when": 1786714075102,
+      "tag": "0013_productive_old_lace",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "5",
+      "when": 1786745322693,
+      "tag": "0014_abnormal_the_leader",
+      "breakpoints": true
+    }
+  ]
+}

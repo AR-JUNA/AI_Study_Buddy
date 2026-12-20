@@ -1,0 +1,3 @@
+# Latest Enhancement Visual Verification
+
+The planner route visibly shows the new PDF and Share controls on each plan card while preserving the Export calendar and New study plan actions. The assistant route retains the material-selection context surface and empty chat state; the new voice feedback is attached to the composer and will appear while recording or transcribing. The quiz route loaded its skeleton state in the captured session, and the invalid public share token correctly loaded a public skeleton state before the unavailable-link response. No route crash or visible overflow was observed in the desktop captures.

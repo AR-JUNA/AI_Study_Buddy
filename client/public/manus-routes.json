@@ -1,0 +1,13 @@
+{
+  "routes": [
+    { "path": "/", "title": "Home" },
+    { "path": "/materials", "title": "Materials" },
+    { "path": "/assistant", "title": "AI Assistant" },
+    { "path": "/planner", "title": "Study Planner" },
+    { "path": "/analytics", "title": "Progress & Analytics" },
+    { "path": "/settings", "title": "Settings" },
+    { "path": "/quiz/:id", "title": "Quiz" },
+    { "path": "/share/:token", "title": "Shared Study Result" },
+    { "path": "/404", "title": "Not Found" }
+  ]
+}
